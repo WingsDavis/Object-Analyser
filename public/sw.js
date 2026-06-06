@@ -1,8 +1,7 @@
 const CACHE_NAME = 'app-shell-v1';
 const ASSETS = [
   '/',
-  '/index.html',
-  '/favicon.ico'
+  '/index.html'
 ];
 
 self.addEventListener('install', (e) => {
